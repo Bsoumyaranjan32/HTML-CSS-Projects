@@ -1,0 +1,826 @@
+/* =========================================
+   Base Styling & Resets
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif; /* Global Font */
+}
+
+/* Color Palette Variables */
+:root {
+    --bg-color: rgb(211, 211, 211);
+    --bg-color-1: rgb(255, 212, 220);
+    --bg-color-2: rgb(255, 166, 0);
+    --bg-color-3: rgb(225, 0, 255);
+    --bg-color-4: rgb(0, 195, 255);
+    --text-1: rgb(132, 10, 231);
+    --text-2: rgb(247, 160, 0);
+    --text-3: white;
+    --text-4: black;
+}
+
+/* Main Body Layout */
+body {
+    background: var(--bg-color);
+    height: 205vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================================
+   Main CSS Grid Container
+   ========================================= */
+.main-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(10, minmax(60px, 1fr));
+    justify-content: center;
+    align-content: stretch;
+    max-width: 1050px;
+    width: 100%;
+    min-height: 900px;
+    gap: 1.5rem;
+}
+
+/* =========================================
+   Card 1: Create and Schedule Content
+   ========================================= */
+.card-1 {
+    background: var(--bg-color-1);
+    border-radius: 12px;
+    grid-column: 1 / 2;
+    grid-row: 1 / 5;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-1 h1 {
+    margin-top: 25px;
+    padding: 25px;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 25px;
+}
+
+.card-1 span {
+    font-style: italic;
+    color: var(--text-1);
+}
+
+.card-1 button {
+    padding: 15px 24px;
+    background: var(--bg-color-2);
+    border-radius: 25px;
+    border: none;
+    margin-left: 25px;
+    margin-right: 25px;
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: var(--text-1);
+}
+
+.card-1 button i {
+    color: var(--text-1);
+    margin-left: 6px;
+}
+
+
+/* =========================================
+   Card 2: Social Media 10x Faster
+   ========================================= */
+.card-2 {
+    background: var(--bg-color-3);
+    border-radius: 12px;
+    grid-column: 2 / 4;
+    grid-row: 1 / 4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-2 h1 {
+    padding: 25px;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 42px;
+    color: var(--text-3);
+}
+
+.card-2 span {
+    font-style: normal;
+    color: var(--text-2);
+}
+
+.card-2 span-1 {
+    font-style: italic;
+    color: var(--text-3);
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+}
+
+.card-2 i {
+    font-size: 18px;
+    color: var(--text-2);
+}
+
+.review {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 17px;
+}
+
+.review h2 {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text-3);
+}
+
+.card-3 {
+    background: var(--bg-color-4); /* Light purple to match the image, using var 1 for now but you can change it */
+    border-radius: 12px; /* Slightly more rounded */
+    grid-column: 4 / 5;
+    grid-row: 1 / 7;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-3 h1 {
+    margin-top: 15px;
+    padding: 30px 30px 10px 30px;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: -1.5px;
+    color: #111;
+}
+
+.analytics { 
+    margin-bottom: 10px;
+    margin-left: 5px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding-left: 25px; /* Pushes the card from the left so it perfectly touches the right edge */
+}
+
+.analytics-card {
+    background: white;
+    width: 100%;
+    padding: 25px 20px 25px 25px;
+    border-radius: 24px 0px 0px 24px; /* Only round top and bottom left */
+    box-shadow: -10px 10px 30px rgba(0,0,0,0.04);
+}
+
+.analytics-card h3 { 
+    color: #1a2a4e; 
+    margin-bottom: 15px; 
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.analytics-card hr { 
+    border: 0; 
+    border-top: 1px solid #f4f4f5; 
+    margin-bottom: 15px; 
+}
+
+/* Days Tabs */
+.days-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  color: #a1a1aa;
+}
+
+.day {
+    font-size: 13px;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.day.active {
+  background: var(--bg-color-1); /* Pink */
+  color: #e11d48; /* Darker pink for text */
+  border-radius: 12px;
+}
+
+/* Graph Styling */
+.graph-container {
+  text-align: center;
+  position: relative;
+}
+
+.badge {
+  display: inline-block;
+  background: #dcfce7;
+  color: #166534;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.bars-wrapper {
+    margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end; 
+  height: 100px;
+  padding: 0 5px;
+}
+
+.bar-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px; /* Space between bar and text */
+}
+
+.bar {
+  width: 18px;
+  background-color: var(--text-1); /* All bars are purple as in the image */
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.bar-group span {
+  color: #a1a1aa;
+  font-size: 12px;
+}
+
+h3 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #000000;
+    letter-spacing: -0.3px;
+}
+
+.card-3 h2 {
+    margin-top: -20px;
+    padding: 30px 20px 30px 30px;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+
+/* =========================================
+   Card 4: Write Content using AI (Chat UI)
+   ========================================= */
+.card-4 {
+    background: #ffcc66;
+    border-radius: 12px;
+    grid-column: 1 / 2;
+    grid-row: 5 / 10;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-4 h1 {
+    padding: 30px 25px 20px 30px;
+    text-align: left;
+    font-size: 34px;
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: -1.5px;
+    color: #111;
+}
+
+.chat-container {
+    background: white;
+    width: 85%;
+    margin: 25px auto 25px auto;
+    padding: 20px;
+    border-radius: 20px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.message-row {
+    margin-top: 10px;
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    gap: 10px;
+}
+
+.user {
+    justify-content: flex-end;
+}
+
+.ai {
+    justify-content: flex-start;
+}
+
+.bubble {
+    padding: 12px 16px;
+    border-radius: 18px;
+    font-size: 13px;
+    line-height: 1.4;
+    max-width: 80%;
+}
+
+.user-bubble {
+    background-color: #fce7f3; /* Light pinkish */
+    color: #333;
+    border-bottom-right-radius: 4px;
+    font-weight: 500;
+}
+
+.ai-bubble {
+    background-color: #ffedd5; /* Light orangeish */
+    color: #333;
+    border-bottom-left-radius: 4px;
+    font-weight: 500;
+}
+
+.avatar img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #eee;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.icon-sparkle {
+    color: #8b5cf6;
+    background: #ede9fe;
+    font-size: 18px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* Floating Action Button */
+.floating-btn {
+    position: absolute;
+    right: -10px;
+    top: 40%;
+    transform: translateY(-50%);
+    width: 70px;
+    height: 70px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.arrow {
+    width: 50px;
+    height: 50px;
+    background: #ffcc66;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #8b5cf6;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* =========================================
+   Card 5: Multiple Accounts Management
+   ========================================= */
+.card-5 {
+    background: rgb(247, 247, 247);
+    border-radius: 12px;
+    grid-column: 2 / 3;
+    grid-row: 4 / 7;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.accounts-wrapper {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+    padding-left: 15px;
+    margin-bottom: 15px;
+    width: max-content; 
+}
+
+.account-pill {
+    background: white;
+    padding: 10px 25px 10px 10px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.account-icon {
+    width: 45px;
+    height: 45px;
+    background: #ffcc66;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #8b5cf6;
+    font-size: 24px;
+}
+
+.account-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.account-details h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 2px;
+    letter-spacing: -0.5px;
+}
+
+.account-details p {
+    font-size: 12px;
+    color: #a1a1aa;
+    font-weight: 500;
+}
+
+.card-5 h1 {
+    padding: 10px 25px 30px 25px;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    color: #111;
+}
+
+.card-6 {
+    background: #ffcc66;
+    border-radius: 12px;
+    grid-column: 3 / 4;
+    grid-row: 4 / 7;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.card-6 h1 {
+    padding: 25px 25px 30px 25px;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    color: #111;
+}
+
+.calender-wrapper {
+    flex: 1;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.calender-card {
+    background: white;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px 12px 0px 0px;
+    overflow: hidden;
+    box-shadow: 0 -5px 15px rgba(0,0,0,0.05);
+}
+
+.month-header {
+    background: #8b5cf6;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.month-header h3 {
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.month-header p {
+    color: white;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.days-row {
+    padding: 25px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.check-circle {
+    width: 28px;
+    height: 28px;
+    background: #8b5cf6;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 12px;
+}
+
+.card-7 {
+    background: white;
+    border-radius: 12px;
+    grid-column: 2 / 3;
+    grid-row: 7 / 10;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-7 h1 {
+    padding: 25px 35px 25px 25px;
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.card-7 p {
+    padding-left: 25px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.card-7 .img {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.card-7 img {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #eee;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.card-8 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #8b5cf6;
+    border-radius: 12px;
+    grid-column: 3 / 5;
+    grid-row: 7 / 10;
+    position: relative;
+    overflow: hidden;
+}
+
+.main-growth-card {
+    background: white;
+    width: 43%;
+    height: 75%;
+    margin: 25px 30px;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.growth-title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #a1a1aa;
+    margin-bottom: 10px;
+}
+
+.growth-stats {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.growth-stats h2 {
+    font-size: 34px;
+    font-weight: 600;
+    color: #111;
+    letter-spacing: -1.5px;
+}
+
+.growth-badge {
+    background: #dcfce7;
+    color: #166534;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.growth-bars {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 12px;
+    height: 110px;
+    margin-top: auto;
+    margin-bottom: 0px;
+}
+
+.growth-bar {
+    flex: 1;
+    background: #8b5cf6;
+    border-radius: 20px;
+}
+
+.overlap-growth-card {
+    position: absolute;
+    bottom: 20px;
+    right: 196px;
+    background: white;
+    padding: 9px 9px 9px 9px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.overlap-growth-icon {
+    width: 55px;
+    height: 55px;
+    background: #ffcc66;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #8b5cf6;
+    font-size: 24px;
+}
+
+.overlap-growth-details .growth-title {
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.overlap-growth-details .growth-stats {
+    margin-bottom: 0;
+    gap: 10px;
+}
+
+.overlap-growth-details h2 {
+    font-size: 28px;
+    letter-spacing: -1px;
+}
+
+.overlap-growth-details .growth-badge {
+    font-size: 11px;
+    padding: 3px 8px;
+}
+
+.card-8 h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: white;
+}
+
+/* =========================================
+   Responsive Design / Media Queries 
+   ========================================= */
+
+/* Tablet & Smaller Screens (max-width: 1024px) */
+@media screen and (max-width: 1024px) {
+    /* Update body height so it grows with content and doesn't get cut off */
+    body {
+        height: auto;
+        min-height: 100vh;
+        padding: 40px 20px;
+        align-items: flex-start; 
+    }
+
+    /* Change grid from 4 columns to 2 columns */
+    .main-container {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto; /* Let rows size automatically */
+        min-height: auto;
+    }
+
+    /* Adjust Card Placements for 2 Columns */
+    .card-1 { grid-column: 1 / 2; grid-row: auto; }
+    .card-2 { grid-column: 2 / 3; grid-row: auto; }
+    
+    /* Make Card 3 span across both columns for better fit */
+    .card-3 { grid-column: 1 / 3; grid-row: auto; }
+    
+    .card-4 { grid-column: 1 / 2; grid-row: auto; }
+    .card-5 { grid-column: 2 / 3; grid-row: auto; }
+    .card-6 { grid-column: 1 / 2; grid-row: auto; }
+    .card-7 { grid-column: 2 / 3; grid-row: auto; }
+    
+    /* Make Card 8 span across both columns */
+    .card-8 { grid-column: 1 / 3; grid-row: auto; }
+
+    /* Fix internal elements sizing for tablet */
+    .main-growth-card {
+        width: 50%; /* Make growth card wider on smaller screens */
+        height: auto; /* Let it size based on content since parent height is now auto */
+        margin: 25px auto; /* Center it */
+    }
+    
+    .overlap-growth-card {
+        right: 15%; /* Adjust overlapping position to stay visible */
+    }
+}
+
+/* Mobile Screens (max-width: 768px) */
+@media screen and (max-width: 768px) {
+    /* Change grid from 2 columns to 1 single column */
+    .main-container {
+        grid-template-columns: 1fr; /* Single column layout */
+    }
+
+    /* Make all cards span the full single column */
+    .card-1, .card-2, .card-3, .card-4, .card-5, .card-6, .card-7, .card-8 {
+        grid-column: 1 / -1; 
+        grid-row: auto;
+    }
+
+    /* Card 3 tweaks for mobile */
+    .analytics {
+        padding-left: 10px; /* Reduce padding to fit mobile */
+    }
+
+    .bars-wrapper {
+        gap: 5px; /* Reduce gap between bars */
+    }
+
+    /* Card 4 (Chat Interface) tweaks for mobile */
+    .chat-container {
+        width: 100%; /* Fill container width */
+        max-width: 300px; /* But keep a reasonable max width */
+        padding: 15px;
+    }
+    
+    .floating-btn {
+        right: 0px; /* Move button inward so it doesn't get cut off on small screens */
+    }
+
+    /* Card 5 (Account Pills) tweaks for mobile */
+    .accounts-wrapper {
+        flex-direction: column; /* Stack pills vertically */
+        align-items: center; /* Center them */
+        padding-left: 0;
+        width: 100%;
+    }
+
+    .account-pill {
+        width: 80%; /* Expand pills width */
+        justify-content: center; /* Center content inside pill */
+    }
+
+    /* Card 8 (Growth Graph) tweaks for mobile */
+    .main-growth-card {
+        width: 90%; /* Take up most of the card width */
+        padding: 15px; /* Reduce padding */
+        margin: 20px auto 100px auto; /* Add huge bottom margin so overlapping card has space */
+    }
+
+    .overlap-growth-card {
+        bottom: 10px; /* Bring it closer to bottom */
+        right: 10px; /* Adjust right position */
+        padding: 10px 15px; /* Shrink padding slightly */
+    }
+
+    .overlap-growth-details h2 {
+        font-size: 20px; /* Shrink font size */
+    }
+    
+    .overlap-growth-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+}

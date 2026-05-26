@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --bg-color: #fcbf49;
+    --card-bg-color: white;
+    --btn-bg: #fcbf49;
+    --text-color: rgb(104, 104, 104);
+    --text2-color: black;
+    --text3-color: rgb(34, 34, 34);
+}
+
+body {
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%; 
+}
+
+.card {
+    background-color: var(--card-bg-color);
+    width: 348px;
+    height: 490px;
+    border-radius: 12px;
+    box-shadow: 2px 3px 3px 2px;
+}
+
+.images img {
+    width: 100%;
+    height: 210px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.learning {
+    padding: 10px;
+}
+
+.btn {
+    margin-top: 0;
+    margin-left: 5px;
+    background-color: var(--btn-bg);
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.date {
+    padding: 12px;
+    padding-left: 5px;
+    color: var(--text2-color);
+}
+
+.title {
+    padding-left: 15px;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.desc {
+    padding: 15px;
+    color: var(--text-color);
+}
+
+.author {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.author img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.name {
+    color: var(--text2-color);
+    font-weight: 700;
+}

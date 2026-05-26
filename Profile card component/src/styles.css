@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --bg-color: rgba(9, 97, 212, 0.85);
+    --bg2-color: rgb(248, 248, 248);
+    --text-color: gray;
+
+}
+
+
+body {
+    background: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    position: relative;
+    height: 350px;
+    width: 350px;
+    background: var(--bg2-color);
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.box1 {
+    height: 110px;
+    width: 100%;
+    background-color: blue;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.box1 img {
+    position: absolute;
+    top: 65px;
+    left: 120px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.box2 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 70px;
+}
+
+.box2 .name {
+    font-size: 1.2rem;
+    margin-left: 5px;
+    font-weight: 700;
+}
+
+.box2 .age {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-left: -65px;
+    color: var(--text-color);
+}
+
+.location p {
+    margin-top: 10px;
+    text-align: center;
+    color: var(--text-color);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+hr {
+    margin-top: 30px;
+    height: 1px;
+}
+
+.box3 {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.box3 .num {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.box4 {
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.box4 .followers {
+    margin-left: -9px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.box4 .likes {
+    margin-right: -15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.box4 .photos {
+    margin-left: 25px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-color);
+}

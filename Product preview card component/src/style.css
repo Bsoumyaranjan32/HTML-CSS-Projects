@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --bg-color: #ccd5ae;
+    --bg2-color: #fff;
+    --text-color: rgb(202, 202, 202);
+    --text2-color: gray;
+    --price-color: #227954;
+}
+
+body {
+    background-color: var(--bg-color);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 500px;
+    height: 400px;
+    background-color: var(--bg2-color);
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.left img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.right h1 {
+    padding: 30px 20px 0px 20px;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.right h2 {
+    padding: 15px 20px 0px 20px;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.right p {
+    padding: 20px 20px 0px 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text2-color);
+}
+
+.rupess {
+    padding: 10px 20px 0px 0px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.rupess h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--price-color);
+}
+
+.rupess p {
+    font-size: 0.7rem;
+    text-decoration: line-through;
+}
+
+.button {
+    padding: 20px 20px 0px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.addtocart {
+    background-color: var(--price-color);
+    color: white;
+    padding: 14px 55px 14px 55px;
+    border-radius: 5px;
+    gap: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.addtocart i {
+    margin-right: 7px;
+}
+
+@media screen and (max-width:500px) {
+    .container {
+        margin-top: 80px;
+        width: 350px;
+        height: 580px;
+        grid-template-columns: 1fr;
+    }
+
+    .left img {
+        border-radius: 10px 10px 0px 0px;
+        height: 270px;
+        display: flex;
+    }
+
+    .right {
+        padding: 10px 30px 0px 10px;
+        margin-top: -50px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+     .right h1{
+        font-size: 0.8rem;
+        letter-spacing: 2px;
+        font-weight: 700;
+        color: var(--text-color);
+    }
+
+    .rupess {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 10px 20px 0px 0px;
+    }
+
+    .button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .addtocart {
+        margin-top: -2px;
+        padding: 12px 97px 12px 97px;
+        width: 100%;
+        font-size: 0.6rem;
+        font-weight: 800;
+        background-color: var(--price-color);
+
+    }
+}

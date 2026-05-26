@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --container-bg-color: skyblue;
+    --bg-color: rgb(80, 80, 226);
+}
+
+body {
+    background-color: var(--bg-color);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.content-container {
+    background-color: rgb(255, 255, 255);
+    /* border: 1px solid black; */
+    height: 530px;
+    width: 350px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 3px 2px;
+}
+
+.QR {
+    margin-top: 12px;
+    margin-left: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    width: 325px;
+    background-color: var(--container-bg-color);
+    border-radius: 10px;
+}
+
+.QR img {
+    height: 180px;
+    width: 200px;
+}
+
+.htext h2 {
+    text-align: center;
+    padding: 10px;
+    color: black;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.dtext p {
+    text-align: center;
+    padding: 18px;
+    color: gray;
+    font-size: 1rem;
+    font-weight: 700;
+}
